@@ -6,8 +6,9 @@ This is a staging preview to show the idea, not the application's source code. I
 
 ## Open it
 
-- Locally: open `index.html` in a browser, or serve the folder (`python3 -m http.server 8787`) and open http://127.0.0.1:8787/.
-- Hosted: enable GitHub Pages on this repository (branch `main`, folder `/`) and share the Pages URL.
+**Live:** https://chirag17peach.github.io/peach-crm-prototype/
+
+Locally: open `index.html` in a browser, or serve the folder (`python3 -m http.server 8787`) and open http://127.0.0.1:8787/.
 
 ## What's in it
 
